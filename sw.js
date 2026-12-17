@@ -1,5 +1,5 @@
 // Cache only public app shell, never Dropbox, tokens, or user data.
-const CACHE='easytechno-shell-v30-security-preview1';
+const CACHE='easytechno-shell-v301-biometric-preview1';
 const ROOT=self.registration.scope;
 const FILES=['index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(p=>new URL(p,ROOT).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES))));
